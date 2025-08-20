@@ -1,0 +1,61 @@
+2025-08-14 18:55:01,373 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ? StartupListener is working!
+2025-08-14 18:55:01,399 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ? Memory Usage at Startup:
+2025-08-14 18:55:01,401 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)    Heap Memory:                                                                               
+2025-08-14 18:55:01,406 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Used: 88.6 MB
+2025-08-14 18:55:01,408 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Committed: 148.0 MB                                                                      
+2025-08-14 18:55:01,410 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Max: 5.9 GB                                                                              
+2025-08-14 18:55:01,411 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)    Non-Heap Memory:                                                                           
+2025-08-14 18:55:01,413 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Used: 62.5 MB                                                                            
+2025-08-14 18:55:01,414 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Committed: 64.4 MB                                                                       
+2025-08-14 18:55:01,416 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)      Max: -1 B                                                                                
+2025-08-14 18:55:01,417 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread)    Heap Memory Efficiency: 59.85%              2025-08-14 18:55:01,419 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ??  JVM Uptime: 5s 331ms
+2025-08-14 18:55:01,420 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ? JVM Version: 21.0.4
+2025-08-14 18:55:01,421 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ? JVM Vendor: Oracle Corporation
+2025-08-14 18:55:01,431 INFO  [com.emp.ser.StartupListener] (Quarkus Main Thread) ? Available Processors: 4
+2025-08-14 18:55:01,601 INFO  [io.quarkus] (Quarkus Main Thread) employee-service 1.0.0-SNAPSHOT on JVM (powered by Quarkus 3.25.3) started in 4.367s. Listening on: http://0.0.0.0:8080
+2025-08-14 18:55:01,602 INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+2025-08-14 18:55:01,603 INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [cdi, rest, rest-jackson, smallrye-context-propagation, vertx]
+
+===Dev
+==================================================================dev====================================================================================
+
+2025-08-16 20:25:31,590 INFO  [com.emp.ser.StartupListener] (main) ? StartupListener is working!   
+2025-08-16 20:25:31,590 INFO  [com.emp.ser.StartupListener] (main) ? Memory Usage at Startup:      
+2025-08-16 20:25:31,590 INFO  [com.emp.ser.StartupListener] (main)    Heap Memory:
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Used: 4.0 MB
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Committed: 4.0 MB
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Max: 19.0 GB
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)    Non-Heap Memory:
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Used: 0 B
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Committed: 0 B
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)      Max: -1 B
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main)    Heap Memory Efficiency: 100.00%
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main) ??  JVM Uptime: 49ms
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main) ? JVM Version: 21.0.8
+2025-08-16 20:25:31,591 INFO  [com.emp.ser.StartupListener] (main) ? JVM Vendor: Oracle Corporation
+2025-08-16 20:25:31,592 INFO  [com.emp.ser.StartupListener] (main) ? Available Processors: 4       
+2025-08-16 20:25:31,593 DEBUG [io.net.buf.PooledByteBufAllocator] (vert.x-eventloop-thread-0) -Dio.netty.allocator.numHeapArenas: 8
+2025-08-16 20:25:31,593 DEBUG [io.net.buf.PooledByteBufAllocator] (vert.x-eventloop-thread-0) -Dio.netty.allocator.numDirectArenas: 8
+
+
+
+==== prod native but windows exe file=========================================native(production)========================================
+
+2025-08-16 20:29:06,072 INFO  [com.emp.ser.StartupListener] (main) ? StartupListener is working!
+2025-08-16 20:29:06,091 INFO  [com.emp.ser.StartupListener] (main) ? Memory Usage at Startup:
+2025-08-16 20:29:06,095 INFO  [com.emp.ser.StartupListener] (main)    Heap Memory:
+2025-08-16 20:29:06,097 INFO  [com.emp.ser.StartupListener] (main)      Used: 5.1 MB
+2025-08-16 20:29:06,097 INFO  [com.emp.ser.StartupListener] (main)      Committed: 384.0 MB        
+2025-08-16 20:29:06,098 INFO  [com.emp.ser.StartupListener] (main)      Max: 5.9 GB
+2025-08-16 20:29:06,098 INFO  [com.emp.ser.StartupListener] (main)    Non-Heap Memory:
+2025-08-16 20:29:06,099 INFO  [com.emp.ser.StartupListener] (main)      Used: 21.6 MB
+2025-08-16 20:29:06,100 INFO  [com.emp.ser.StartupListener] (main)      Committed: 24.8 MB
+2025-08-16 20:29:06,104 INFO  [com.emp.ser.StartupListener] (main)      Max: -1 B
+2025-08-16 20:29:06,104 INFO  [com.emp.ser.StartupListener] (main)    Heap Memory Efficiency: 1.34%
+2025-08-16 20:29:06,106 INFO  [com.emp.ser.StartupListener] (main) ??  JVM Uptime: 2s 310ms        
+2025-08-16 20:29:06,106 INFO  [com.emp.ser.StartupListener] (main) ? JVM Version: 21.0.4
+2025-08-16 20:29:06,107 INFO  [com.emp.ser.StartupListener] (main) ? JVM Vendor: Oracle Corporation
+2025-08-16 20:29:06,108 INFO  [com.emp.ser.StartupListener] (main) ? Available Processors: 4   
+
+==================================================================jvm (jar)====================================================================================
+

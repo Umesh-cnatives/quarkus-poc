@@ -1,0 +1,11 @@
+<hazelcast xmlns="http://www.hazelcast.com/schema/config">
+  <cluster-name>order-notification-cluster</cluster-name>
+  <network>
+    <join>
+      <multicast enabled="false"/>
+      <tcp-ip enabled="true">
+        <member>127.0.0.1:5701</member>
+      </tcp-ip>
+    </join>
+  </network>
+</hazelcast>
